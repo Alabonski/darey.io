@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    
+}
+
+.hero {
+    padding: 20px;
+    background-color: #ffecbd;
+    margin-bottom: 10px;
+    
+    
+}
+
+.wrapper-1 h1 {
+    font-family: inter;
+    text-align: center;
+    font-size: 40px;
+    line-height: 40px;
+    margin-top: 10px;
+}
+
+.wrapper-1 p {
+    font-family: inter;
+    text-align: center;
+    font-style: italic;
+    margin: 10px;
+    line-height: 20px;
+}
+
+.sign-wrap {
+    display: flex;
+    justify-content: center;
+}
+
+.sign-wrap button {
+    padding: 10px;
+    border: 2px solid green;
+    background-color: #fff;
+    color: #138b53;
+    border-radius: 10px;
+}
+
+.row {
+    /* border: 8px solid red; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 80%;
+    margin: 0 auto;
+
+    
+
+}
+
+.column {
+    align-items: center;
+}
+
+.column img {
+    width: 20px;
+    height: 20px;
+    
+    
+}
+
+#column-1 {
+    background-color: #8a2be2;
+    padding: 1em;
+}
+
+#column-2 {
+    background-color: #e22b2b;
+    padding: 1em;
+}
+
+#column-3 {
+    background-color: #138b53;
+    padding: 1em;
+}
+
+.row h1 {
+    font-family: inter;
+    font-size: 10px;
+    color: #fff;
+}
+
+footer {
+    padding: 40px 20px;
+    text-align: center;
+    margin-top: auto;
+}
+
+.bottom-bar {
+    background-color: #000;
+    color: #fff;
+}
+
+@media only screen and (min-width: 768px) {
+
+.row {
+    flex-direction: row;
+    justify-content: space-evenly;
+    width: 80%;
+    margin: 0 auto;
+}
+}
